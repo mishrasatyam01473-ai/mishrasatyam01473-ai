@@ -2,8 +2,6 @@
 
 ### A passionate Full Stack developer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mishrasatyam01473-ai" alt="mishrasatyam01473-ai" /></a> </p>
-
 - 📫 How to reach me **mishrasatyam01473@gmail.com**
 
 - 👨‍💻 All of my projects are available at **[https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)**
