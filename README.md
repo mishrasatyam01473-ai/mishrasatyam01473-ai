@@ -2,6 +2,8 @@
 
 ### Full Stack Developer | React.js | Node.js | JavaScript
 
+###I'm an IT student and aspiring Full Stack Developer from India, passionate about building modern, responsive and scalable web applications.
+
 - 📫 How to reach me **mishrasatyam01473@gmail.com**
 
 - 👨‍💻 All of my projects are available at **[https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)**
