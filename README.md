@@ -1,4 +1,4 @@
-# Hi 👋, I'm Satyam Mishra
+# Hi, I'm Satyam Mishra 👋
 
 ### A passionate Full Stack developer
 
