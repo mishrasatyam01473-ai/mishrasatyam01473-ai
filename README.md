@@ -1,6 +1,6 @@
 # Hi, I'm Satyam Mishra 👋
 
-### A passionate Full Stack developer
+### Full Stack Developer | React.js | Node.js | JavaScript
 
 - 📫 How to reach me **mishrasatyam01473@gmail.com**
 
