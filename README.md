@@ -1,157 +1,99 @@
-<!-- Animated Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=190&section=header&text=Satyam%20Mishra&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%2C%20Node.js%2C%20Java%20%26%20SQL&descAlignY=60&descSize=16&animation=fadeIn" alt="Satyam Mishra - Full Stack Developer Animated Header Banner" width="100%" />
-</p>
+## Hi, I'm Satyam Mishra — Full Stack Developer
 
-<!-- Animated Typing SVG -->
-<p align="center">
-  <a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+MERN+Stack+%26+Java;Building+Fast%2C+User-Friendly+Web+Applications;Selenium+WebDriver+%2B+TestNG+Automation+Engineer;Exploring+RAG%2C+LLMs+%26+AI-Powered+Products" alt="Animated typing introduction for Satyam Mishra: Full Stack Developer, MERN Stack, Java, Selenium Automation, and RAG/LLMs" />
-  </a>
-</p>
+`IT Student` · `Full Stack Developer` · `QA Automation Engineer` · `Mumbai, India`
 
-<!-- Quick Interactive Navigation (Internal Anchors for UX & SEO) -->
-<p align="center">
-  <a href="#about-me">About</a> •
-  <a href="#featured-projects">Projects</a> •
-  <a href="#languages--tech-stack">Tech Stack</a> •
-  <a href="#github-analytics">Analytics</a> •
-  <a href="#connect-with-me">Connect</a>
-</p>
-
-<!-- Action Badges -->
-<p align="center">
-  <a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-mishrasatyam.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Satyam Mishra Portfolio Website" />
-  </a>
-  <a href="https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Resume-View%20PDF-0F172A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Satyam Mishra Resume PDF" />
-  </a>
-  <a href="mailto:mishrasatyam01473@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Satyam Mishra" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=mishrasatyam01473-ai&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Satyam Mishra GitHub Profile Views Counter" />
-</p>
+[About](#about-me) · [Tech Stack](#tech-stack) · [Projects](#featured-projects) · [Profile Card](#developer-profile) · [Connect](#connect)
 
 ---
-
-## Hi, I'm Satyam Mishra — Full Stack Developer 👋
-
-**IT Student | Full Stack Web Developer | QA Automation & AI Enthusiast**  
-Based in **Mumbai, India** — building fast, scalable, and user-friendly web applications using the **MERN Stack**, **Java**, **SQL**, and **Selenium WebDriver**.
 
 <a id="about-me"></a>
 ### About Me
 
-- 🔭 **Currently Building:** Full-stack **MERN Stack** applications and automated **Selenium + TestNG** test frameworks
-- 🌱 **Currently Learning:** **RAG (Retrieval-Augmented Generation)**, **LLMs**, and cloud-native architectures
-- 👨‍💻 **All Projects:** [https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)
-- 📄 **Experience & Resume:** [Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)
-- 📫 **Reach Me:** [mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)
+I build fast, user-friendly full-stack web applications with the **MERN Stack**, **Java**, and **SQL**, and write end-to-end automated test suites using **Selenium WebDriver** and **TestNG**.
 
-<details>
-<summary>💻 <strong>Interactive Terminal Card — Click to run my CLI business card</strong></summary>
-<br />
+- **Currently Working On:** Full-stack **MERN Stack** applications and **Selenium + TestNG** test automation
+- **Currently Learning:** **RAG (Retrieval-Augmented Generation)**, **LLMs**, and scalable backend systems
+- **Portfolio:** [mishrasatyam.vercel.app](https://mishrasatyam.vercel.app/)
+- **Resume:** [Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)
+- **Email:** [mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)
 
-Run this command in your terminal to view my interactive developer card:
+---
+
+<a id="developer-profile"></a>
+### Developer Profile
+
+```json
+{
+  "name": "Satyam Mishra",
+  "username": "mishrasatyam01473-ai",
+  "role": "Full Stack Developer",
+  "location": "Mumbai, Maharashtra, India",
+  "focus": [
+    "MERN Stack (MongoDB, Express, React, Node.js)",
+    "Java & SQL Backend Systems",
+    "Selenium WebDriver + TestNG Automation",
+    "RAG & LLM Exploration"
+  ],
+  "portfolio": "https://mishrasatyam.vercel.app/",
+  "resume": "https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf",
+  "email": "mishrasatyam01473@gmail.com"
+}
+```
+
+Run my interactive terminal card in your CLI:
 
 ```bash
 npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
 ```
 
-</details>
+---
+
+<a id="tech-stack"></a>
+### Tech Stack
+
+```text
+├── Frontend & Mobile  │ React, React Native, HTML5, CSS3, Sass, Tailwind CSS, Flutter, Dart, Electron
+├── Backend & APIs     │ Node.js, Express.js, Django, .NET, REST APIs, Postman
+├── Databases          │ MongoDB, PostgreSQL, MySQL, Oracle SQL
+├── Languages          │ JavaScript, Java, Python, C, C++, C#
+├── QA & Automation    │ Selenium WebDriver, TestNG, Maven, JUnit
+└── Tools & Data       │ Git, GitHub, NumPy, Pandas, Arduino
+```
 
 ---
 
 <a id="featured-projects"></a>
 ### Featured Projects
 
-| Project | Description | Tech Stack | Links |
+| Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Crowd-Funding Web App** | Full-stack crowdfunding platform with campaign creation, admin approval, and Razorpay checkout | React, Node.js, JavaScript | [GitHub Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) • [Live Demo](https://crowd-funding-app-six.vercel.app) |
-| **AutomationTesting-Sprint2** | End-to-end automated test suite & defect reports for the Crowd-Funding Web App | Java, Selenium WebDriver, TestNG, Maven | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
-| **Brotocol Demo (XYZ Hotel)** | Luxury guest portal and mobile concierge dashboard | JavaScript, React | [GitHub Repo](https://github.com/mishrasatyam01473-ai/brotocol_demo) • [Live Demo](https://brotocol-demo.vercel.app) |
-| **AI Background Remover** | Web application to remove image backgrounds automatically | Python, Streamlit | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AI-Background-remover) |
-| **Jagdamb Restaurant & Juice Bar** | Responsive restaurant and juice bar storefront website | JavaScript, Web | [GitHub Repo](https://github.com/mishrasatyam01473-ai/JAGDAMB_RESTUARANT_WEBSITE) • [Live Demo](https://jagdambjuicebar.vercel.app) |
+| **Crowd-Funding Web App** | Crowdfunding platform with campaign creation, admin approval, and Razorpay checkout | `React` `Node.js` `JavaScript` | [Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) · [Live](https://crowd-funding-app-six.vercel.app) |
+| **AutomationTesting-Sprint2** | End-to-end Selenium + TestNG suite and defect reports for the Crowd-Funding App | `Java` `Selenium` `TestNG` `Maven` | [Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
+| **Brotocol Demo (XYZ Hotel)** | Luxury guest portal and mobile concierge dashboard | `JavaScript` `React` | [Repo](https://github.com/mishrasatyam01473-ai/brotocol_demo) · [Live](https://brotocol-demo.vercel.app) |
+| **AI Background Remover** | Web app that removes image backgrounds automatically | `Python` `Streamlit` | [Repo](https://github.com/mishrasatyam01473-ai/AI-Background-remover) |
+| **Jagdamb Restaurant & Juice Bar** | Responsive restaurant and juice bar storefront website | `JavaScript` `Web` | [Repo](https://github.com/mishrasatyam01473-ai/JAGDAMB_RESTUARANT_WEBSITE) · [Live](https://jagdambjuicebar.vercel.app) |
+| **Movie Management System** | Menu-driven Java app with custom exception handling and search | `Java` `OOP` | [Repo](https://github.com/mishrasatyam01473-ai/MovieManagementSystem) |
 
-<details>
-<summary>📂 <strong>Explore More Repositories (19+ Public Repos)</strong></summary>
-<br />
-
-- [HotelBookingAutomation-](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) — Automated hotel booking test flows
-- [CrowdFundingAppAutomation](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) — Selenium automation suite for Crowd-Funding App
-- [LibraryManagementSystem](https://github.com/mishrasatyam01473-ai/LibraryManagementSystem) — Java-based library management system
-- [MovieManagementSystem](https://github.com/mishrasatyam01473-ai/MovieManagementSystem) — Menu-driven Java application with custom exception handling
-- [View all repositories on GitHub →](https://github.com/mishrasatyam01473-ai?tab=repositories)
-
-</details>
+Browse all 19+ repositories: [github.com/mishrasatyam01473-ai?tab=repositories](https://github.com/mishrasatyam01473-ai?tab=repositories)
 
 ---
 
-<a id="languages--tech-stack"></a>
-### Languages & Tech Stack
+<a id="connect"></a>
+### Connect
 
-**Core Stack:** React, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, Java, Python, JavaScript, TypeScript, Tailwind CSS, Selenium WebDriver, TestNG, Postman, Git
+```text
+GitHub     -> https://github.com/mishrasatyam01473-ai
+LinkedIn   -> https://linkedin.com/in/satyam-mishra3
+X/Twitter  -> https://twitter.com/SatyamMish47438
+Instagram  -> https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq
+Email      -> mishrasatyam01473@gmail.com
+Portfolio  -> https://mishrasatyam.vercel.app/
+```
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py,js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Satyam Mishra Core Tech Stack: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python, JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Git, Postman, Selenium" />
-</p>
-
-<details>
-<summary>🛠️ <strong>Click to view Additional Languages, Mobile & Data Tools</strong></summary>
-<br />
-
-**Additional Technologies:** C, C++, C#, .NET, Django, Flutter, Dart, Electron, React Native, Oracle, NumPy, Pandas, Arduino
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,django,flutter,dart,electron,react,arduino&perline=10" alt="Additional technologies used by Satyam Mishra: C, C++, C#, .NET, Django, Flutter, Dart, Electron, React Native, Arduino" />
-</p>
-
-</details>
-
----
-
-<a id="github-analytics"></a>
-### GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="Satyam Mishra GitHub Profile Statistics Card" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&layout=compact&locale=en" alt="Satyam Mishra Top Programming Languages on GitHub" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true" alt="Satyam Mishra GitHub Contribution Streak Statistics" />
-</p>
-
-<details>
-<summary>📈 <strong>Contribution Activity Graph — Click to expand</strong></summary>
-<br />
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishrasatyam01473-ai&theme=tokyo-night&hide_border=true" alt="Satyam Mishra GitHub Contribution Activity Graph" width="100%" />
-</p>
-</details>
-
----
-
-<a id="connect-with-me"></a>
-### Connect with Me
-
-<p align="center">
-  <a href="https://github.com/mishrasatyam01473-ai" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-mishrasatyam01473--ai-181717?style=for-the-badge&logo=github&logoColor=white" alt="Satyam Mishra on GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/satyam-mishra3" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Satyam%20Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Satyam Mishra on LinkedIn" />
-  </a>
-  <a href="https://twitter.com/SatyamMish47438" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/X-SatyamMish47438-000000?style=for-the-badge&logo=x&logoColor=white" alt="Satyam Mishra on X" />
-  </a>
-  <a href="https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-mishraa.satyam__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Satyam Mishra on Instagram" />
-  </a>
-</p>
-
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e293b,100:0f172a&height=110&section=footer" alt="Footer wave banner for Satyam Mishra GitHub Profile" width="100%" />
-</p>
+| Platform | Handle / Link |
+| :--- | :--- |
+| **GitHub** | [mishrasatyam01473-ai](https://github.com/mishrasatyam01473-ai) |
+| **LinkedIn** | [satyam-mishra3](https://linkedin.com/in/satyam-mishra3) |
+| **X (Twitter)** | [SatyamMish47438](https://twitter.com/SatyamMish47438) |
+| **Instagram** | [mishraa.satyam_](https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq) |
+| **Email** | [mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com) |
