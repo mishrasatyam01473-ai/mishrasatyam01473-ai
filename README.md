@@ -16,9 +16,9 @@
 ╰─────────────────────────────────────────────────────────────────────────────╯
 ```
 
-<!-- Movable / Animated Typing Intro (Clickable -> Portfolio) -->
+<!-- Movable / Animated Typing Intro (Internal Link -> Featured Projects) -->
 <p align="center">
-  <a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer">
+  <a href="#featured-projects">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Namaste+!+I'm+Satyam+Mishra!;Full+Stack+Developer+%7C+React%2C+Node.js%2C+Java+%26+SQL;Building+MERN+Stack+Apps+%26+Selenium+Test+Suites;Currently+Exploring+RAG%2C+LLMs+%26+AI+Agents" alt="Animated typing introduction for Satyam Mishra: Full Stack Developer, MERN Stack, Java, Selenium Automation, and RAG/LLMs" />
   </a>
 </p>
@@ -35,10 +35,12 @@
 
 ---
 
-## Namaste, I'm Satyam Mishra
+## Namaste, I'm Satyam Mishra — Full Stack Developer (React, Node.js, Java & SQL)
 ### IT Student | Full Stack Developer | Exploring AI & Web Technologies
 
 <a id="about-me"></a>
+
+I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-friendly web applications with **React**, **Node.js**, **Express.js**, **MongoDB**, **Java**, and **SQL**, alongside automated QA test suites using **Selenium WebDriver**, **TestNG**, and **Maven**.
 
 - 🔭 I'm currently working on **a MERN Stack Project**
 - 🌱 I'm currently learning **RAG and LLM**
@@ -73,6 +75,8 @@
 | **Brotocol Demo (XYZ Hotel)** | Luxury guest portal and mobile concierge dashboard | JavaScript, React | [GitHub Repo](https://github.com/mishrasatyam01473-ai/brotocol_demo) • [Live Demo](https://brotocol-demo.vercel.app) |
 | **AI Background Remover** | Web application to remove image backgrounds automatically | Python, Streamlit | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AI-Background-remover) |
 | **Jagdamb Restaurant & Juice Bar** | Responsive restaurant and juice bar storefront website | JavaScript, Web | [GitHub Repo](https://github.com/mishrasatyam01473-ai/JAGDAMB_RESTUARANT_WEBSITE) • [Live Demo](https://jagdambjuicebar.vercel.app) |
+
+**More GitHub Repositories:** [HotelBookingAutomation-](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) · [CrowdFundingAppAutomation](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) · [LibraryManagementSystem](https://github.com/mishrasatyam01473-ai/LibraryManagementSystem) · [MovieManagementSystem](https://github.com/mishrasatyam01473-ai/MovieManagementSystem) · [Sprint_2_manual_testing](https://github.com/mishrasatyam01473-ai/Sprint_2_manual_testing) · [View All 19+ Repositories →](https://github.com/mishrasatyam01473-ai?tab=repositories)
 
 ---
 
