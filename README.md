@@ -80,15 +80,19 @@
 <h3 align="left">🛠️ Languages and Tools:</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py,js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Core stack: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python, JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Git, Postman, Selenium" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py&perline=8" alt="Core Frontend, Backend, Database and Languages: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,cs,dart,django,dotnet,electron,flutter&perline=9" alt="Additional languages and frameworks: Arduino, C, C++, C#, Dart, Django, .NET, Electron, Flutter" />
-  <br /><br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Web, Version Control and QA Tools: JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Git, Postman, Selenium" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,cs,dart,django,dotnet,electron,flutter&perline=9" alt="Additional Languages and Frameworks: Arduino, C, C++, C#, Dart, Django, .NET, Electron, Flutter" />
+</p>
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="42" height="42" />
 </p>
 
 ---
@@ -114,18 +118,7 @@
 <a id="connect-with-me"></a>
 <h3 align="left">🤝 Connect with me:</h3>
 <p align="left">
-  <a href="https://github.com/mishrasatyam01473-ai" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Satyam Mishra on GitHub" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/satyam-mishra3" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Satyam Mishra on LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Satyam Mishra on Instagram" height="30" width="40" />
-  </a>
-  <a href="https://twitter.com/SatyamMish47438" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Satyam Mishra on X (Twitter)" height="30" width="40" />
-  </a>
+  <a href="https://github.com/mishrasatyam01473-ai" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Satyam Mishra on GitHub" height="36" width="46" /></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/satyam-mishra3" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Satyam Mishra on LinkedIn" height="36" width="46" /></a>&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Satyam Mishra on Instagram" height="36" width="46" /></a>&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/SatyamMish47438" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Satyam Mishra on X (Twitter)" height="36" width="46" /></a>
 </p>
 
 ---
