@@ -2,11 +2,15 @@ name: Auto-Update Profile README
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+
+concurrency:
+  group: auto-update-readme
+  cancel-in-progress: true
 
 permissions:
   contents: write
