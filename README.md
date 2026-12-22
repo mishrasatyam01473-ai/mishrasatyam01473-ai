@@ -24,9 +24,9 @@
 </p>
 
 <!-- Interactive Quick-Jump Navigation (Internal Anchors for UX & SEO) -->
-<p align="center">
-  <a href="#about-me"><kbd>&nbsp;🧑‍💻 About&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#achievements"><kbd>&nbsp;🏆 Trophies&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#featured-projects"><kbd>&nbsp;🚀 Projects&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#languages-and-tools"><kbd>&nbsp;🛠️ Tech Stack&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#github-analytics"><kbd>&nbsp;📊 Analytics&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#connect-with-me"><kbd>&nbsp;🤝 Connect&nbsp;</kbd></a>
-</p>
+<h4 align="center">
+  <a href="#about-me"><kbd>&ensp;🧑‍💻 About&ensp;</kbd></a>&nbsp;&nbsp;<a href="#achievements"><kbd>&ensp;🏆 Trophies&ensp;</kbd></a>&nbsp;&nbsp;<a href="#featured-projects"><kbd>&ensp;🚀 Projects&ensp;</kbd></a>&nbsp;&nbsp;<a href="#languages-and-tools"><kbd>&ensp;🛠️ Tech Stack&ensp;</kbd></a>&nbsp;&nbsp;<a href="#github-analytics"><kbd>&ensp;📊 Analytics&ensp;</kbd></a>&nbsp;&nbsp;<a href="#connect-with-me"><kbd>&ensp;🤝 Connect&ensp;</kbd></a>
+</h4>
 
 <!-- Profile Views & Quick Action Badges -->
 <p align="center">
