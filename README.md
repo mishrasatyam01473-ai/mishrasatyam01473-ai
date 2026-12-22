@@ -1,7 +1,13 @@
-<!-- Animated Moving Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Satyam%20Mishra&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=IT%20Student%20%7C%20Full%20Stack%20Developer%20%7C%20Exploring%20AI%20%26%20Web%20Technologies&descAlignY=62&descSize=15&animation=twinkling" alt="Satyam Mishra - Full Stack Developer Animated Wave Header" width="100%" />
-</p>
+<!-- Dotted Code Header Banner (Zero External Image Dependency) -->
+```text
+ ⣿⣿⣿   ⣿⣿⣿  ⣿⣿⣿⣿⣿ ⣿   ⣿  ⣿⣿⣿  ⣿   ⣿     ⣿   ⣿ ⣿⣿⣿  ⣿⣿⣿  ⣿   ⣿ ⣿⣿⣿⣿   ⣿⣿⣿ 
+⣿     ⣿   ⣿   ⣿    ⣿ ⣿  ⣿   ⣿ ⣿⣿ ⣿⣿     ⣿⣿ ⣿⣿  ⣿  ⣿     ⣿   ⣿ ⣿   ⣿ ⣿   ⣿
+ ⣿⣿⣿  ⣿⣿⣿⣿⣿   ⣿     ⣿   ⣿⣿⣿⣿⣿ ⣿ ⣿ ⣿     ⣿ ⣿ ⣿  ⣿   ⣿⣿⣿  ⣿⣿⣿⣿⣿ ⣿⣿⣿⣿  ⣿⣿⣿⣿⣿
+    ⣿ ⣿   ⣿   ⣿     ⣿   ⣿   ⣿ ⣿   ⣿     ⣿   ⣿  ⣿      ⣿ ⣿   ⣿ ⣿  ⣿  ⣿   ⣿
+ ⣿⣿⣿  ⣿   ⣿   ⣿     ⣿   ⣿   ⣿ ⣿   ⣿     ⣿   ⣿ ⣿⣿⣿  ⣿⣿⣿  ⣿   ⣿ ⣿   ⣿ ⣿   ⣿
+─────────────────────────────────────────────────────────────────────────
+   IT Student  •  Full Stack Developer  •  AI & QA Automation Engineer
+```
 
 <!-- Movable / Animated Typing Intro (Clickable -> Portfolio) -->
 <p align="center">
@@ -22,16 +28,7 @@
 
 <!-- Profile Views & Quick Action Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mishrasatyam01473-ai&label=Profile+views&color=0e75b6&style=flat-square" alt="Satyam Mishra GitHub Profile Views Counter" />
-  <a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-mishrasatyam.vercel.app-0e75b6?style=flat-square&logo=vercel&logoColor=white" alt="Satyam Mishra Portfolio Website" />
-  </a>
-  <a href="https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Resume-View%20PDF-1e293b?style=flat-square&logo=readthedocs&logoColor=white" alt="Satyam Mishra Resume PDF" />
-  </a>
-  <a href="mailto:mishrasatyam01473@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mishrasatyam01473%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Satyam Mishra" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=mishrasatyam01473-ai&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Satyam Mishra GitHub Profile Views Counter" />&nbsp;&nbsp;<a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-mishrasatyam.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Satyam Mishra Portfolio Website" /></a>&nbsp;&nbsp;<a href="https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Resume-View%20PDF-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Satyam Mishra Resume PDF" /></a>&nbsp;&nbsp;<a href="mailto:mishrasatyam01473@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Satyam Mishra" /></a>
 </p>
 
 ---
@@ -142,7 +139,9 @@ npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
   </a>
 </p>
 
-<!-- Animated Moving Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" alt="Satyam Mishra GitHub Profile Animated Footer Wave" width="100%" />
-</p>
+<!-- Dotted Code Footer Banner -->
+```text
+· · ───────────────────────────────────────────────────────────────── · ·
+  Thanks for visiting!  •  github.com/mishrasatyam01473-ai  •  Mumbai, IN
+· · ───────────────────────────────────────────────────────────────── · ·
+```
