@@ -19,7 +19,7 @@
 <!-- Movable / Animated Typing Intro (Clickable -> Portfolio) -->
 <p align="center">
   <a href="https://mishrasatyam.vercel.app/" target="_blank" rel="noreferrer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Namaste+I'm+Satyam+Mishra!;Full+Stack+Developer+%7C+React%2C+Node.js%2C+Java+%26+SQL;Building+MERN+Stack+Apps+%26+Selenium+Test+Suites;Currently+Exploring+RAG%2C+LLMs+%26+AI+Agents" alt="Animated typing introduction for Satyam Mishra: Full Stack Developer, MERN Stack, Java, Selenium Automation, and RAG/LLMs" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Namaste+!+I'm+Satyam+Mishra!;Full+Stack+Developer+%7C+React%2C+Node.js%2C+Java+%26+SQL;Building+MERN+Stack+Apps+%26+Selenium+Test+Suites;Currently+Exploring+RAG%2C+LLMs+%26+AI+Agents" alt="Animated typing introduction for Satyam Mishra: Full Stack Developer, MERN Stack, Java, Selenium Automation, and RAG/LLMs" />
   </a>
 </p>
 
