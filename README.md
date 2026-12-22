@@ -44,15 +44,10 @@
 - 👨‍💻 All of my projects are available at **[https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)**
 - 📄 Know about my experiences **[https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)**
 
-<details>
-<summary>💻 <strong>Interactive Terminal Card — Click to view CLI command</strong></summary>
-<br />
-
-```bash
-npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
-```
-
-</details>
+- 💻 **Terminal Card:**
+  ```bash
+  npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
+  ```
 
 ---
 
@@ -86,9 +81,6 @@ npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py,js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Core stack: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python, JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Git, Postman, Selenium" />
 </p>
 
-<details>
-<summary>⚡ <strong>Click to view Full Tech Stack (C, C++, C#, .NET, Django, Flutter, Dart, Electron, Data & Embedded)</strong></summary>
-<br />
 <p align="left">
   <img src="https://skillicons.dev/icons?i=arduino,c,cpp,cs,dart,django,dotnet,electron,flutter&perline=9" alt="Additional languages and frameworks: Arduino, C, C++, C#, Dart, Django, .NET, Electron, Flutter" />
   <br /><br />
@@ -96,7 +88,6 @@ npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="40" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
 </p>
-</details>
 
 ---
 
@@ -112,13 +103,9 @@ npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true" alt="Satyam Mishra GitHub Contribution Streak Stats" />
 </p>
 
-<details>
-<summary>📈 <strong>Contribution Activity Graph — Click to expand</strong></summary>
-<br />
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishrasatyam01473-ai&theme=tokyo-night&hide_border=true" alt="Satyam Mishra GitHub Contribution Activity Graph" width="100%" />
 </p>
-</details>
 
 ---
 
