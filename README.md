@@ -2,10 +2,6 @@
 
 ### IT Student | Full Stack Developer | Exploring AI & Web Technologies.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mishrasatyam01473-ai&label=Profile views&color=0e75b6&style=flat" alt="mishrasatyam01473-ai" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mishrasatyam01473-ai" alt="mishrasatyam01473-ai" /></a> </p>
-
 - 🔭 I'm currently working on **a MERN Stack Project**
 
 - 🌱 I'm currently learning **RAG and LLM**
