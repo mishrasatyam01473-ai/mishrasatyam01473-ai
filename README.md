@@ -1,33 +1,84 @@
-# Hi , I'm Satyam Mishra 👋
+## Hi, I'm Satyam Mishra — Full Stack Developer (React, Node.js & Java) 👋
 
-### IT Student | Full Stack Developer | Exploring AI & Web Technologies.
+**IT Student | Full Stack Web Developer | QA Automation & AI Enthusiast**  
+Based in **Mumbai, India** — building fast, user-friendly full-stack web applications with the **MERN Stack**, **Java**, **SQL**, and **Selenium WebDriver**.
 
-- 🔭 I'm currently working on **a MERN Stack Project**
+---
 
-- 🌱 I'm currently learning **RAG and LLM**
+### About Me
 
-- 📫 How to reach me **mishrasatyam01473@gmail.com**
+- 🔭 **Currently Building:** Full-stack **MERN Stack** web applications and end-to-end **Selenium + TestNG** automation suites
+- 🌱 **Currently Learning:** **RAG (Retrieval-Augmented Generation)**, **LLMs**, and scalable backend architecture
+- 👨‍💻 **Portfolio:** [https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)
+- 📄 **Resume:** [Satyam Mishra Resume (PDF)](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)
+- 📫 **Email:** [mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)
+- 💻 **Terminal Card:**
+  ```bash
+  npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
+  ```
 
-- 👨‍💻 All of my projects are available at **[https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)**
+---
 
-- 📄 Know about my experiences **[https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)**
+### Featured Projects
 
-- >_ Terminal Card  npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Crowd-Funding Web App** | Full-stack crowdfunding platform with campaign creation, admin approval, and Razorpay checkout | React, Node.js, JavaScript | [GitHub Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) • [Live Demo](https://crowd-funding-app-six.vercel.app) |
+| **AutomationTesting-Sprint2** | End-to-end automated test suite & defect reports for the Crowd-Funding Web App | Java, Selenium WebDriver, TestNG, Maven | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
+| **Brotocol Demo (XYZ Hotel)** | Luxury guest portal and mobile concierge dashboard | JavaScript, React | [GitHub Repo](https://github.com/mishrasatyam01473-ai/brotocol_demo) • [Live Demo](https://brotocol-demo.vercel.app) |
+| **AI Background Remover** | Web application to remove image backgrounds automatically | Python, Streamlit | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AI-Background-remover) |
+| **Jagdamb Restaurant & Juice Bar** | Responsive restaurant and juice bar storefront website | JavaScript, Web | [GitHub Repo](https://github.com/mishrasatyam01473-ai/JAGDAMB_RESTUARANT_WEBSITE) • [Live Demo](https://jagdambjuicebar.vercel.app) |
 
-<h3 align="left">Connect with me:</h3>
+> Browse all public repositories on [GitHub Repositories](https://github.com/mishrasatyam01473-ai?tab=repositories).
+
+---
+
+### Languages & Tech Stack
+
+**Frontend & Mobile:** React, React Native, Next.js, HTML5, CSS3, Sass, Tailwind CSS, Flutter, Dart, Electron  
+**Backend & Databases:** Node.js, Express.js, Django, .NET, MongoDB, PostgreSQL, MySQL, Oracle  
+**Languages & QA / Tools:** JavaScript, Java, Python, C, C++, C#, Selenium WebDriver, TestNG, Postman, Git, NumPy, Pandas, Arduino
+
 <p align="left">
-<a href="https://github.com/mishrasatyam01473-ai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mishrasatyam01473-ai" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/satyam-mishra3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="satyam-mishra3" height="30" width="40" /></a>
-<a href="https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" height="30" width="40" /></a>
-<a href="https://twitter.com/SatyamMish47438" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="SatyamMish47438" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py,js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Satyam Mishra Full Stack Tech Stack: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python, JavaScript, HTML, CSS, Tailwind, Sass, Git, Postman, Selenium" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/arduino" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=arduino" alt="arduino" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/csharp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cs" alt="csharp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dart" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dart" alt="dart" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dotnet" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dotnet" alt="dotnet" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/electron" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=electron" alt="electron" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/oracle" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/reactnative" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sass" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sass" alt="sass" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/selenium" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=selenium" alt="selenium" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a></p>
+<details>
+<summary>Additional Languages & Frameworks</summary>
+<br />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,django,flutter,dart,electron,react,arduino&perline=10" alt="Additional technologies: C, C++, C#, .NET, Django, Flutter, Dart, Electron, React Native, Arduino" />
+</p>
+</details>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&locale=en&layout=compact" alt="mishrasatyam01473-ai" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&locale=en" alt="mishrasatyam01473-ai" /></p>
+### GitHub Analytics
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&" alt="mishrasatyam01473-ai" /></p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&locale=en" alt="Satyam Mishra GitHub Profile Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&locale=en&layout=compact" alt="Satyam Mishra Top Programming Languages on GitHub" />
+</p>
 
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai" alt="Satyam Mishra GitHub Contribution Streak Stats" />
+</p>
+
+---
+
+### Connect with Me
+
+<p align="left">
+  <a href="https://github.com/mishrasatyam01473-ai" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Satyam Mishra on GitHub" height="30" width="40" />
+  </a>
+  <a href="https://linkedin.com/in/satyam-mishra3" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Satyam Mishra on LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://twitter.com/SatyamMish47438" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Satyam Mishra on X (Twitter)" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/mishraa.satyam_?jplx=cGxmcGZ6dXBlZ2Nq" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Satyam Mishra on Instagram" height="30" width="40" />
+  </a>
+</p>
