@@ -76,7 +76,24 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 | **AI Background Remover** | Web application to remove image backgrounds automatically | Python, Streamlit | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AI-Background-remover) |
 | **Jagdamb Restaurant & Juice Bar** | Responsive restaurant and juice bar storefront website | JavaScript, Web | [GitHub Repo](https://github.com/mishrasatyam01473-ai/JAGDAMB_RESTUARANT_WEBSITE) • [Live Demo](https://jagdambjuicebar.vercel.app) |
 
-**More GitHub Repositories:** [HotelBookingAutomation-](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) · [CrowdFundingAppAutomation](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) · [LibraryManagementSystem](https://github.com/mishrasatyam01473-ai/LibraryManagementSystem) · [MovieManagementSystem](https://github.com/mishrasatyam01473-ai/MovieManagementSystem) · [Sprint_2_manual_testing](https://github.com/mishrasatyam01473-ai/Sprint_2_manual_testing) · [View All 19+ Repositories →](https://github.com/mishrasatyam01473-ai?tab=repositories)
+**More GitHub Repositories:** [HotelBookingAutomation-](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) · [CrowdFundingAppAutomation](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) · [LibraryManagementSystem](https://github.com/mishrasatyam01473-ai/LibraryManagementSystem) · [MovieManagementSystem](https://github.com/mishrasatyam01473-ai/MovieManagementSystem) · [Sprint_2_manual_testing](https://github.com/mishrasatyam01473-ai/Sprint_2_manual_testing) · [View All Repositories →](https://github.com/mishrasatyam01473-ai?tab=repositories)
+
+<h3 align="left">⚡ Latest Active Repositories (Auto-Updated):</h3>
+
+<!-- AUTO-REPOS:START -->
+| Repository | Description | Language | Updated | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **satyammishra** | Project repository | `JavaScript` | 2026-12-22 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
+| **AutomationTesting-Sprint2** | Automation Testing using Java, TestNG, Selenium of my own website named "Crowd Fun... | `HTML` | 2026-12-21 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
+| **HotelBookingAutomation-** | Project repository | `HTML` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) |
+| **CrowdFundingAppAutomation** | Testing my own build Crowd Funding Website in selenium. this is an Automation Test... | `Java` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) |
+| **crowd-funding-app** | Project repository | `JavaScript` | 2026-12-17 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) • [Live Demo](https://crowd-funding-app-six.vercel.app) |
+| **Sprint_2_manual_testing** | Project repository | `Docs` | 2026-12-15 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/Sprint_2_manual_testing) |
+<!-- AUTO-REPOS:END -->
+
+<!-- AUTO-STATS:START -->
+> **Auto-Synced GitHub Snapshot:** `19` Public Repositories · `5` Total Stars · Active Languages: `HTML`, `Java`, `JavaScript`, `Python`
+<!-- AUTO-STATS:END -->
 
 ---
 
@@ -97,8 +114,8 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <h3 align="left">📊 GitHub Analytics:</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="Satyam Mishra GitHub Profile Statistics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact" alt="Satyam Mishra Top Programming Languages on GitHub" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&cache_seconds=1800" alt="Satyam Mishra GitHub Profile Statistics" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact&cache_seconds=1800" alt="Satyam Mishra Top Programming Languages on GitHub" width="49%" />
 </p>
 
 <p align="center">
@@ -106,7 +123,7 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mishrasatyam01473-ai&theme=tokyo-night&hide_border=true" alt="Satyam Mishra GitHub Contribution Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mishrasatyam01473-ai&theme=tokyonight" alt="Satyam Mishra GitHub Contribution Activity Summary" width="100%" />
 </p>
 
 ---
