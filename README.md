@@ -128,6 +128,18 @@
   </a>
 </p>
 
+---
+
+<!-- Dynamic Developer Quote (Tokyo Night) -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Developer Quote for Satyam Mishra GitHub Profile" />
+</p>
+
+<!-- Animated Typing Footer -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Thanks+for+visiting+my+GitHub+profile!;Star+a+repository+if+you+find+it+helpful+%E2%AD%90;Open+to+Full+Stack+%26+QA+Automation+collaborations!" alt="Animated footer greeting for Satyam Mishra GitHub Profile" />
+</p>
+
 <!-- Dotted Code Footer Banner -->
 ```text
 · · ───────────────────────────────────────────────────────────────── · ·
