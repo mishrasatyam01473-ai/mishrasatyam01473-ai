@@ -114,16 +114,16 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <h3 align="left">📊 GitHub Analytics:</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&cache_seconds=1800" alt="Satyam Mishra GitHub Profile Statistics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact&cache_seconds=1800" alt="Satyam Mishra Top Programming Languages on GitHub" width="49%" />
+  <img src="./assets/github-stats.svg" alt="Satyam Mishra GitHub Profile Statistics" width="49%" />
+  <img src="./assets/top-langs.svg" alt="Satyam Mishra Top Programming Languages on GitHub" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true&locale=en&cache_seconds=1800" alt="Satyam Mishra GitHub Contribution Streak and Total Contributions Stats" />
+  <img src="./assets/streak-stats.svg" alt="Satyam Mishra GitHub Contribution Streak and Total Contributions Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mishrasatyam01473-ai&theme=tokyonight" alt="Satyam Mishra GitHub Contribution Activity Summary" width="100%" />
+  <img src="./assets/profile-details.svg" alt="Satyam Mishra GitHub Contribution Activity Summary" width="100%" />
 </p>
 
 ---

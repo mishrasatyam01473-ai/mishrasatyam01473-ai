@@ -1,0 +1,54 @@
+name: Update Profile Analytics SVGs
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats-svgs
+  cancel-in-progress: true
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and validate analytics SVGs
+        run: |
+          mkdir -p assets /tmp/stats
+
+          fetch_svg() {
+            url="$1"
+            dest="$2"
+            tmp="/tmp/stats/$(basename "$dest")"
+            if curl -fsSL --retry 3 --retry-delay 5 "$url" -o "$tmp" && grep -q "<svg" "$tmp"; then
+              mv "$tmp" "$dest"
+              echo "Updated $dest"
+            else
+              echo "Skipped $dest (non-SVG or fetch error)"
+            fi
+          }
+
+          fetch_svg "https://github-stats-extended.vercel.app/api?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&cache_seconds=1800" "assets/github-stats.svg"
+          fetch_svg "https://github-stats-extended.vercel.app/api/top-langs/?username=mishrasatyam01473-ai&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact&cache_seconds=1800" "assets/top-langs.svg"
+          fetch_svg "https://streak-stats.demolab.com?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true&locale=en" "assets/streak-stats.svg"
+          fetch_svg "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mishrasatyam01473-ai&theme=tokyonight" "assets/profile-details.svg"
+
+      - name: Commit and push updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git diff --staged --quiet || (git commit -m "chore: refresh GitHub analytics SVGs" && git push)
