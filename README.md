@@ -1,27 +1,19 @@
-<!-- High-Precision Dotted Portrait + Neofetch Profile Card (Code-Only) -->
+<!-- Developer Terminal Hero Card -->
 ```text
-⢒⢌⢢⢣⢢⢂⠇⡑⡅⣆⢅⢥⢐⢀⢃⢐⢐⠨⡘⣜⢬⣏⡗⣏⡛⡮⣞⢮⢫⢮⣫⢫⡳⡯⡻⣝⡽⣮⡳⣝⡮⡷⣹⣺   SATYAM MISHRA (@mishrasatyam01473-ai)
-⠌⠢⣢⡨⠊⠌⡫⣎⠪⡌⣄⡊⢆⠳⡢⠰⡰⡱⢭⢪⢑⣕⢍⢂⠪⣘⢎⢎⢢⢑⠱⣣⢳⢝⢽⡺⣽⡺⣵⣳⣳⢝⣗⢽   ─────────────────────────────────────────
-⢌⢆⠥⡹⡔⣄⢂⢆⢳⡨⣑⡳⣌⢲⠼⡕⣞⣜⢅⠧⡋⡎⡪⡳⣙⢜⢌⡪⢌⠃⢏⢮⢮⢮⡳⡹⣢⢫⢮⡺⣺⡳⡳⣓   Role     : Full Stack Developer (MERN)
-⠅⠍⡈⢒⢹⢘⢪⢃⢇⠝⠌⢞⠕⢫⢳⡢⡢⡣⠭⠱⡱⡨⠣⠑⠁⠍⠇⢇⢕⡡⡑⡕⡧⡧⣳⡹⠮⡏⣗⡝⡞⢮⣺⢼   Focus    : React, Node.js, Java, SQL
-⢑⠡⠐⠠⠑⡁⠇⡝⡌⡆⣖⢦⠺⡰⡃⢇⢇⢎⣎⠁⠀⠀⠀⠀⠀⠀⠀⢁⠂⠅⡣⢣⣓⢫⠸⡸⣛⢮⣣⡫⣎⢷⠸⡱   Testing  : Selenium WebDriver + TestNG
-⠀⠄⠀⢀⠁⠄⡑⠌⡢⢁⠂⠊⢌⠢⢌⠜⢜⠪⡪⡊⠀⠀⠀⠀⠀⠀⠀⠀⢌⢑⠱⢑⠈⠢⡑⠡⠣⡡⡪⢹⢢⢕⢹⢐   Learning : RAG, LLMs & AI Web Apps
-⠀⠀⢀⠂⠣⢣⠀⠅⡀⠀⠀⠀⠠⠈⠢⠡⢈⢎⠀⢰⢀⢄⠄⠀⠀⠀⠀⠀⡘⡤⡘⢔⢕⢐⠄⡋⡧⡕⡜⠞⡆⡎⡆⢆   Location : Mumbai, Maharashtra, India
-⠠⢀⠀⠀⠀⠀⠂⠁⠀⠀⠀⠂⠀⡀⢀⠠⠐⡀⢡⠃⠄⠃⡀⠀⠀⠀⠀⠀⡔⡌⠆⡕⡔⡔⡑⡠⠡⡃⠧⠌⡊⢎⢌⢆   Web      : mishrasatyam.vercel.app
-⠀⠄⢀⠀⠄⠁⠂⠌⢂⠀⠂⠀⠠⠀⡀⠢⠨⣠⠣⠁⠀⠀⢱⠀⠀⠀⠠⠀⡑⡑⡅⠕⠡⠊⠪⡊⢆⡊⠂⡣⡊⢎⢆⣎
-⢀⠀⠀⠀⡀⠄⠀⡐⡐⠀⠀⠀⠄⠠⠐⠠⢑⢕⠈⠀⠄⢂⡸⢠⢂⢎⡾⡷⣐⢄⢌⠠⡈⠀⢑⠨⠢⡫⣗⠝⡼⣱⡱⢜   ─────────────────────────────────────────
-⠁⠂⠈⢠⢀⠀⠀⠀⠀⠀⠀⢀⠀⠀⠐⢈⠪⣂⣴⡿⣿⠋⠨⠪⠋⡃⠆⢊⢢⠥⡪⣱⣈⢰⢑⠠⡂⢌⠄⠑⠨⢕⣜⢲   CORE STACK
-⠀⠀⠁⠂⡐⡐⠠⠀⡈⢤⠔⣝⡑⠄⡀⡀⠑⠑⡑⡉⡂⢌⠢⡨⡘⡈⢬⣼⣾⣾⣽⡨⢬⠪⢂⢔⢌⢢⢴⡩⠩⡪⢔⢕   • Frontend : React, Next.js, Tailwind
-⢢⢣⠪⡢⡢⡢⡡⡣⣢⡑⡅⣎⢜⠥⢖⢦⢢⡪⡲⡆⠨⢐⠕⠌⡐⢐⣿⣿⣿⢿⡿⣟⢔⢕⠧⡵⡧⢇⡣⡣⡳⢜⡜⢬   • Backend  : Node.js, Express, Java
-⡢⡱⡱⡱⡡⡣⣃⢱⡱⣙⡺⣜⢴⡱⡥⡫⡺⣜⠏⡫⠀⠅⠌⠀⠀⠉⡯⡷⣟⢯⡛⣎⠰⠑⡴⢗⠙⣼⢜⠜⡬⢢⡋⠮   • Database : MongoDB, PostgreSQL, MySQL
-⢮⢮⢞⢮⡺⡜⣎⢮⢺⡪⡞⡮⡳⡱⡱⢤⡓⡵⢓⠄⠂⠀⠀⠀⠀⠀⢸⢯⡳⣝⢜⢆⠐⠨⡂⠸⠘⠌⢄⢂⠎⢪⢢⠪   • QA Suite : Selenium, TestNG, Maven
-⡣⡣⡏⡎⠞⠮⡎⡗⣗⢵⢝⢼⢱⢙⠨⣠⣌⠮⢠⠁⠐⠀⠀⠀⠀⠀⢸⣯⣟⡮⣞⠅⠀⠅⡐⠒⣀⢃⠓⠸⠸⢄⢂⠪
-⣗⢷⣳⢵⣣⢷⢝⡮⡳⡱⠑⢇⠓⡕⡁⡒⢜⠤⡅⠡⠈⠀⠀⠀⠀⠀⢸⣿⣻⡺⡕⠅⢔⠄⡀⠃⢀⢂⠅⡍⡗⡅⠎⡣   ─────────────────────────────────────────
-⡪⡫⢮⣹⣸⢍⡷⡻⠵⡣⠅⠠⡑⠜⢌⠲⠠⢅⡀⠁⠄⠂⠀⠀⠀⠀⢽⣻⢮⢪⢊⠀⠀⡆⠈⢀⠀⢂⢌⢊⢎⡜⢕⢸   Terminal : npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
-⡽⣜⣕⣕⢵⢽⢮⣊⠄⢊⠀⠂⠀⠌⢄⠨⠐⠠⡁⡁⠄⠀⡀⠀⠀⠀⢹⡺⣝⢌⠂⡀⠂⠐⡐⡐⠐⠨⡈⡢⡑⢜⢂⢃
-⢷⢳⡯⣞⣝⢝⡌⣌⠡⡁⡀⢀⢀⠈⢰⠘⢝⠩⡊⠀⠠⠁⠀⠀⠀⢀⣼⣟⠕⡅⠑⠠⠀⡁⢀⠁⠁⠕⣐⠄⢝⠨⢑⢂
-⠳⠓⠏⠓⠝⢘⠑⠡⢁⢂⠡⣄⢀⠄⡄⡔⡀⡩⢀⠁⠀⠠⠀⠀⣰⢿⡝⡎⠌⢂⠁⠀⠀⠀⠀⢠⠡⠀⡐⡁⡡⡪⡘⡌
-⢅⢧⢧⢣⢳⡨⡠⣅⣅⣄⢈⢪⣰⠕⢇⢧⠳⠀⡂⢀⠀⠀⠀⢴⣻⡣⠣⢁⠀⡀⡦⡣⡑⢧⣳⣲⢝⣽⣪⢯⣳⣕⡵⣝
+╭─────────────────────────────────────────────────────────────────────────────╮
+│  ● ● ●   satyam@mishrasatyam01473-ai: ~/portfolio                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│      ╔═══════════╗     Name     : Satyam Mishra                             │
+│      ║  ╔═════╗  ║     Role     : Full Stack Developer (MERN & Java)        │
+│      ║  ║ <S> ║  ║     Stack    : React · Node.js · Express · SQL · MongoDB │
+│      ║  ╚═════╝  ║     QA       : Selenium WebDriver · TestNG · Maven       │
+│      ╚═══════════╝     Learning : RAG · LLMs · AI-Powered Web Apps          │
+│       \  \   /  /      Location : Mumbai, India                             │
+│        \__\_/__/       Website  : https://mishrasatyam.vercel.app/          │
+│                                                                             │
+│  $ npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam              │
+╰─────────────────────────────────────────────────────────────────────────────╯
 ```
 
 <!-- Movable / Animated Typing Intro (Clickable -> Portfolio) -->
