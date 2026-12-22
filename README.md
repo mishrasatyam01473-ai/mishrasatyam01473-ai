@@ -42,11 +42,11 @@
 
 I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-friendly web applications with **React**, **Node.js**, **Express.js**, **MongoDB**, **Java**, and **SQL**, alongside automated QA test suites using **Selenium WebDriver**, **TestNG**, and **Maven**.
 
-- 🔭 I'm currently working on **a MERN Stack Project**
-- 🌱 I'm currently learning **RAG and LLM**
-- 📫 How to reach me **[mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)**
-- 👨‍💻 All of my projects are available at **[https://mishrasatyam.vercel.app/](https://mishrasatyam.vercel.app/)**
-- 📄 Know about my experiences **[https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)**
+- 🔭 I'm currently building **full-stack MERN Stack applications (MongoDB, Express.js, React.js, Node.js) & REST APIs**
+- 🌱 I'm currently learning **RAG (Retrieval-Augmented Generation), LLMs, Python & Flask**
+- 📫 How to reach me: **[mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)**
+- 👨‍💻 All of my projects are available at **[Satyam Mishra — Full Stack Developer Portfolio](https://mishrasatyam.vercel.app/)** (or connect on **[LinkedIn](https://linkedin.com/in/satyam-mishra3)**)
+- 📄 Know about my experiences: **[Satyam Mishra — Full Stack & QA Resume (PDF)](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)**
 
 - 💻 **Terminal Card:**
   ```bash
