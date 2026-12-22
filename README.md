@@ -25,12 +25,7 @@
 
 <!-- Interactive Quick-Jump Navigation (Internal Anchors for UX & SEO) -->
 <p align="center">
-  <a href="#about-me">About</a> •
-  <a href="#achievements">Trophies</a> •
-  <a href="#featured-projects">Projects</a> •
-  <a href="#languages-and-tools">Tech Stack</a> •
-  <a href="#github-analytics">Analytics</a> •
-  <a href="#connect-with-me">Connect</a>
+  <a href="#about-me"><kbd>&nbsp;🧑‍💻 About&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#achievements"><kbd>&nbsp;🏆 Trophies&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#featured-projects"><kbd>&nbsp;🚀 Projects&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#languages-and-tools"><kbd>&nbsp;🛠️ Tech Stack&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#github-analytics"><kbd>&nbsp;📊 Analytics&nbsp;</kbd></a>&nbsp;&nbsp;<a href="#connect-with-me"><kbd>&nbsp;🤝 Connect&nbsp;</kbd></a>
 </p>
 
 <!-- Profile Views & Quick Action Badges -->
