@@ -12,7 +12,7 @@
 
 - 📄 Know about my experiences **[https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf](https://mishrasatyam.vercel.app/Satyam_Mishra_Resume.pdf)**
 
-- >_ Terminal Card **(npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam)**
+- >_ Terminal Card  npx -y -p https://mishrasatyam.vercel.app/satyam.tgz satyam
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
