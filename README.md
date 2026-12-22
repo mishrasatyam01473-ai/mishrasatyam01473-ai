@@ -35,7 +35,7 @@
 
 ---
 
-## Hi 👋, I'm Satyam Mishra
+## Namaste, I'm Satyam Mishra
 ### IT Student | Full Stack Developer | Exploring AI & Web Technologies
 
 <a id="about-me"></a>
@@ -140,9 +140,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Thanks+for+visiting+my+GitHub+profile!;Star+a+repository+if+you+find+it+helpful+%E2%AD%90;Open+to+Full+Stack+%26+QA+Automation+collaborations!" alt="Animated footer greeting for Satyam Mishra GitHub Profile" />
 </p>
 
-<!-- Dotted Code Footer Banner -->
-```text
-· · ───────────────────────────────────────────────────────────────── · ·
-  Thanks for visiting!  •  github.com/mishrasatyam01473-ai  •  Mumbai, IN
-· · ───────────────────────────────────────────────────────────────── · ·
-```
+<!-- Animated Bug-Hunter Arcade Mini-Game -->
+<p align="center">
+  <a href="https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1400&pause=400&color=38BDF8&center=true&vCenter=true&width=680&lines=%F0%9F%91%BE+BUG+HUNTER+GAME+%3A+%E1%97%A7+%C2%B7+%C2%B7+%F0%9F%90%9B+%C2%B7+%C2%B7+%F0%9F%90%9B+%C2%B7+%C2%B7+%F0%9F%8F%86;%F0%9F%91%BE+BUG+HUNTER+GAME+%3A+%E2%96%B8+%E1%97%A7+%C2%B7+%C2%B7+%F0%9F%90%9B+%C2%B7+%C2%B7+%F0%9F%8F%86;%F0%9F%91%BE+BUG+HUNTER+GAME+%3A+%E2%96%B8+%E2%96%B8+%E1%97%A7+%C2%B7+%C2%B7+%F0%9F%8F%86;%F0%9F%8F%86+ALL+BUGS+SQUASHED!+SELENIUM+TESTS+PASSED!" alt="Animated Bug-Hunter Arcade Mini-Game linking to Satyam Mishra Automation Testing Repository" />
+  </a>
+</p>
+
+<!-- Animated Moving Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" alt="Satyam Mishra GitHub Profile Animated Footer Wave" width="100%" />
+</p>
