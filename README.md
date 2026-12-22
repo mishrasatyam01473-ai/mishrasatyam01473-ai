@@ -79,21 +79,13 @@
 <a id="languages-and-tools"></a>
 <h3 align="left">🛠️ Languages and Tools:</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,mysql,java,py&perline=8" alt="Core Frontend, Backend, Database and Languages: React, Node.js, Express, MongoDB, PostgreSQL, MySQL, Java, Python" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,sass,git,postman,selenium&perline=8" alt="Web, Version Control and QA Tools: JavaScript, HTML5, CSS3, Tailwind CSS, Sass, Git, Postman, Selenium" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,cs,dart,django,dotnet,electron,flutter&perline=9" alt="Additional Languages and Frameworks: Arduino, C, C++, C#, Dart, Django, .NET, Electron, Flutter" />
-</p>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="42" height="42" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react" alt="React & React Native" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=sass" alt="Sass" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=dart" alt="Dart" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=electron" alt="Electron" width="42" height="42" /> |
+| **Backend & Frameworks** | <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=django" alt="Django" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" width="42" height="42" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL" width="42" height="42" /> |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=java" alt="Java" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py" alt="Python" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=c" alt="C" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cs" alt="C#" width="42" height="42" /> |
+| **QA, Data & Tools** | <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium WebDriver" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" alt="Git" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="42" height="42" /> |
 
 ---
 
