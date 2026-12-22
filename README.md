@@ -119,7 +119,7 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true" alt="Satyam Mishra GitHub Contribution Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishrasatyam01473-ai&theme=tokyonight&hide_border=true&locale=en&cache_seconds=1800" alt="Satyam Mishra GitHub Contribution Streak and Total Contributions Stats" />
 </p>
 
 <p align="center">
