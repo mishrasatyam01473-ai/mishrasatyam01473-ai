@@ -108,6 +108,11 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 | **Programming Languages** | <img src="https://skillicons.dev/icons?i=java" alt="Java" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py" alt="Python" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=c" alt="C" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cs" alt="C#" width="42" height="42" /> |
 | **QA, Data & Tools** | <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium WebDriver" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" alt="Git" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="42" height="42" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="42" height="42" /> |
 
+<!-- Mid-Page Animated Engineering Workflow Ticker -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=%E2%9A%99%EF%B8%8F+Architecting+MERN+Stack+Apps+(React+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB);%F0%9F%A7%AA+Automating+E2E+QA+Suites+(Java+%C2%B7+Selenium+WebDriver+%C2%B7+TestNG);%F0%9F%97%84%EF%B8%8F+Designing+SQL+%26+NoSQL+Databases+(PostgreSQL+%C2%B7+MySQL+%C2%B7+Oracle);%F0%9F%A4%96+Building+with+RAG%2C+LLMs+%26+AI-Powered+Web+Technologies" alt="Animated engineering workflow ticker for Satyam Mishra covering MERN Stack, Selenium QA, SQL Databases, and RAG/LLMs" />
+</p>
+
 ---
 
 <a id="github-analytics"></a>
