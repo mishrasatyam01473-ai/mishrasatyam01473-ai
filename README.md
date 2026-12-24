@@ -43,7 +43,8 @@
 I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-friendly web applications with **React**, **Node.js**, **Express.js**, **MongoDB**, **Java**, and **SQL**, alongside automated QA test suites using **Selenium WebDriver**, **TestNG**, and **Maven**.
 
 - 🔭 I'm currently building **full-stack MERN Stack applications (MongoDB, Express.js, React.js, Node.js) & REST APIs**
-- 🚀 **Building at [BROTOCOL](https://brotocol.co.in/):** Smart NFC & QR solutions, hospitality technology (QR ordering & restaurant workflows), and custom business software & automation
+- 💼 **Product Developer @ Quasar Innovative Solutions (Qinso)** *(Sept 2026 – Present)* — Building full-stack web platforms, React interfaces, Node.js REST APIs, EBilling & GeoMapping modules, and RBAC Billing Admin Dashboards (`+35%` workflow efficiency)
+- 🚀 **Developer @ [BROTOCOL](https://brotocol.co.in/):** Smart NFC & QR solutions, hospitality technology (QR ordering & restaurant workflows), and custom business software & automation
 - 🌱 I'm currently learning **RAG (Retrieval-Augmented Generation), LLMs, Python & Flask**
 - 📫 How to reach me: **[mishrasatyam01473@gmail.com](mailto:mishrasatyam01473@gmail.com)**
 - 👨‍💻 All of my projects are available at **[Satyam Mishra — Full Stack Developer Portfolio](https://mishrasatyam.vercel.app/)** (or connect on **[LinkedIn](https://www.linkedin.com/in/mishrasatyam3)**)
@@ -85,7 +86,7 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Updated | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **satyammishra** | Project repository | `JavaScript` | 2026-12-24 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
+| **satyammishra** | Project repository | `JavaScript` | 2026-12-22 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
 | **AutomationTesting-Sprint2** | Automation Testing using Java, TestNG, Selenium of my own website named "Crowd Fun... | `HTML` | 2026-12-21 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
 | **HotelBookingAutomation-** | Project repository | `HTML` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) |
 | **CrowdFundingAppAutomation** | Testing my own build Crowd Funding Website in selenium. this is an Automation Test... | `Java` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) |
