@@ -86,16 +86,16 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Updated | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **satyammishra** | Project repository | `JavaScript` | 2026-12-24 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
+| **satyammishra** | Project repository | `JavaScript` | 2026-12-25 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
+| **AnudipFoundationLMSAutomationTesting** | Performed Automation Testion on the LMS website of the Anudip Foundation(https://l... | `Java` | 2026-12-25 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AnudipFoundationLMSAutomationTesting) |
 | **AutomationTesting-Sprint2** | Automation Testing using Java, TestNG, Selenium of my own website named "Crowd Fun... | `HTML` | 2026-12-21 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
 | **HotelBookingAutomation-** | Project repository | `HTML` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) |
 | **CrowdFundingAppAutomation** | Testing my own build Crowd Funding Website in selenium. this is an Automation Test... | `Java` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) |
 | **crowd-funding-app** | Project repository | `JavaScript` | 2026-12-17 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) • [Live Demo](https://crowd-funding-app-six.vercel.app) |
-| **Sprint_2_manual_testing** | Project repository | `Docs` | 2026-12-15 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/Sprint_2_manual_testing) |
 <!-- AUTO-REPOS:END -->
 
 <!-- AUTO-STATS:START -->
-> **Auto-Synced GitHub Snapshot:** `19` Public Repositories · `5` Total Stars · Active Languages: `HTML`, `Java`, `JavaScript`, `Python`
+> **Auto-Synced GitHub Snapshot:** `20` Public Repositories · `6` Total Stars · Active Languages: `HTML`, `Java`, `JavaScript`, `Python`
 <!-- AUTO-STATS:END -->
 
 ---
