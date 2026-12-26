@@ -130,10 +130,6 @@ www.linkedin.com/in/mishrasatyam3
   <img src="./assets/streak-stats.svg" alt="Satyam Mishra GitHub Contribution Streak and Total Contributions Stats" />
 </p>
 
-<p align="center">
-  <img src="./assets/profile-details.svg" alt="Satyam Mishra GitHub Contribution Activity Summary" width="100%" />
-</p>
-
 ---
 
 <a id="connect-with-me"></a>
