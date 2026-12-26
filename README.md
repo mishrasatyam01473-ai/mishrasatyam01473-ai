@@ -86,16 +86,16 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Updated | Links |
 | :--- | :--- | :--- | :--- | :--- |
+| **75-Hard-LeetCode** | Project repository | `Java` | 2026-12-26 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/75-Hard-LeetCode) |
 | **AnudipFoundationLMSAutomationTesting** | Performed Automation Testion on the LMS website of the Anudip Foundation(https://l... | `Java` | 2026-12-26 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AnudipFoundationLMSAutomationTesting) |
 | **satyammishra** | Project repository | `JavaScript` | 2026-12-25 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
 | **AutomationTesting-Sprint2** | Automation Testing using Java, TestNG, Selenium of my own website named "Crowd Fun... | `HTML` | 2026-12-21 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
 | **HotelBookingAutomation-** | Project repository | `HTML` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) |
 | **CrowdFundingAppAutomation** | Testing my own build Crowd Funding Website in selenium. this is an Automation Test... | `Java` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/CrowdFundingAppAutomation) |
-| **crowd-funding-app** | Project repository | `JavaScript` | 2026-12-17 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/crowd-funding-app) • [Live Demo](https://crowd-funding-app-six.vercel.app) |
 <!-- AUTO-REPOS:END -->
 
 <!-- AUTO-STATS:START -->
-> **Auto-Synced GitHub Snapshot:** `20` Public Repositories · `6` Total Stars · Active Languages: `HTML`, `Java`, `JavaScript`, `Python`
+> **Auto-Synced GitHub Snapshot:** `21` Public Repositories · `6` Total Stars · Active Languages: `HTML`, `Java`, `JavaScript`, `Python`
 <!-- AUTO-STATS:END -->
 
 ---
