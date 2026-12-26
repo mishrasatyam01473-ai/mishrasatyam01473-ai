@@ -86,7 +86,7 @@ I am a **Full Stack Developer** based in **Mumbai, India**, building fast, user-
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Updated | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **AnudipFoundationLMSAutomationTesting** | Performed Automation Testion on the LMS website of the Anudip Foundation(https://l... | `Java` | 2026-12-25 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AnudipFoundationLMSAutomationTesting) |
+| **AnudipFoundationLMSAutomationTesting** | Performed Automation Testion on the LMS website of the Anudip Foundation(https://l... | `Java` | 2026-12-26 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AnudipFoundationLMSAutomationTesting) |
 | **satyammishra** | Project repository | `JavaScript` | 2026-12-25 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/satyammishra) • [Live Demo](https://satyammishra-nine.vercel.app) |
 | **AutomationTesting-Sprint2** | Automation Testing using Java, TestNG, Selenium of my own website named "Crowd Fun... | `HTML` | 2026-12-21 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/AutomationTesting-Sprint2) |
 | **HotelBookingAutomation-** | Project repository | `HTML` | 2026-12-18 | [GitHub Repo](https://github.com/mishrasatyam01473-ai/HotelBookingAutomation-) |
